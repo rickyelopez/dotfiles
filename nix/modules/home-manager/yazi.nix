@@ -65,14 +65,6 @@ in
               desc = "Select empty dirs";
             }
             {
-              on = [
-                "d"
-                "u"
-              ];
-              run = "plugin restore";
-              desc = "Restore last deleted files/folders";
-            }
-            {
               on = "p";
               run = "plugin augment-command.paste";
               desc = "Paste (smart)";
@@ -114,7 +106,6 @@ in
         plugins = {
           augment-command = pkgs.yaziPlugins.augment-command;
           chmod = pkgs.yaziPlugins.chmod;
-          restore = pkgs.yaziPlugins.restore;
           smart-filter = pkgs.yaziPlugins.smart-filter;
         };
 
