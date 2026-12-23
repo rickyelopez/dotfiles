@@ -49,6 +49,7 @@ in
         };
 
       };
+
     }
     // (
       if (!isDarwin) then
@@ -63,6 +64,8 @@ in
             package = pkgs.papirus-icon-theme;
             dark = "Papirus-Dark";
           };
+          # disable gtksourceview to stop wayle from recompiling, which takes forever
+          targets.gtksourceview.enable = false;
         }
       else
         { }
