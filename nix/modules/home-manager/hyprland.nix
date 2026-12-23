@@ -15,10 +15,6 @@ in
     enable = lib.mkEnableOption "home hyprland module.";
   };
 
-  imports = [
-    inputs.hyprland.homeManagerModules.default
-  ];
-
   config = lib.mkIf cfg.enable {
     home = {
       file =
